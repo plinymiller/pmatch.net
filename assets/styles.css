@@ -372,7 +372,7 @@ button[type="submit"]:disabled{opacity:.55;cursor:not-allowed;transform:none}
 .foot-end{max-width:48rem;display:flex;flex-direction:column;align-items:center;gap:.4rem}
 .legal{max-width:48rem;font-size:.8125rem;line-height:1.45}
 .foot-contact{margin-top:0}
-.credit .copy{font:inherit;color:inherit;letter-spacing:inherit;white-space:nowrap}
+.credit .copy{font:inherit;font-size:.75rem;color:inherit;letter-spacing:inherit;white-space:nowrap}
 @media (max-width:640px){.credit{white-space:normal}}
 @media (prefers-reduced-motion:reduce){
   *{scroll-behavior:auto}
