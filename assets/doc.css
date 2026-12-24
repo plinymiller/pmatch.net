@@ -21,3 +21,14 @@
 .doc .callout{margin:1.75rem 0 0;padding:1.25rem 1.25rem 1.4rem;background:var(--slate);border:1px solid var(--line);border-left:4px solid var(--ball)}
 .doc .callout h2{margin:0}
 .foot-contact a{white-space:nowrap}
+/* Draft placeholders: visibly not final copy. */
+.doc .tbd{
+  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  font-size:.9375rem;
+  color:var(--cream);
+  background:var(--slate);
+  border:1.5px dashed var(--mute);
+  border-radius:4px;
+  padding:.1em .45em;
+  white-space:normal;
+}
