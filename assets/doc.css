@@ -1,23 +1,32 @@
-/* Long-form pages: terms, privacy, support. */
+/* Long-form pages: terms, privacy, support. App Design v2. */
 .doc{
-  max-width:46rem;
-  padding:clamp(1.5rem,4vh,2.75rem) 0 clamp(3rem,8vh,5rem);
+  max-width:38rem;
+  padding:clamp(2rem,5vh,3.5rem) 0 clamp(3rem,8vh,5rem);
 }
-.doc-nav{display:flex;gap:1.25rem;margin:0 0 1.75rem;font-size:1rem;font-weight:550}
-.doc-nav a{color:var(--cloud);text-decoration:none;border-bottom:2px solid transparent;padding-bottom:2px}
-.doc-nav a:hover{border-bottom-color:var(--ice)}
-.doc-nav a[aria-current="page"]{color:var(--ball);border-bottom-color:var(--ball)}
-.doc .updated{margin:.85rem 0 0;color:var(--mute);font-size:1rem}
-.doc h2{margin:2.25rem 0 .75rem;color:var(--ball);font-size:1.375rem}
-.doc h3{margin:1.5rem 0 .4rem;font-size:1.125rem;font-weight:650;color:var(--cream)}
+.doc h1{font-size:clamp(3.25rem,8vw,6rem)}
+.doc-nav{display:flex;gap:1.5rem;margin:0 0 2rem;font-size:1rem;font-weight:600}
+.doc-nav a{display:inline-flex;align-items:center;min-height:44px;color:var(--graphite);text-decoration:none;border-bottom:2px solid transparent;padding-bottom:2px}
+.doc-nav a:hover{color:var(--ink);border-bottom-color:var(--outline)}
+.doc-nav a[aria-current="page"]{color:var(--ink);border-bottom-color:var(--ink)}
+.doc .updated{margin:.85rem 0 0;color:var(--graphite);font-size:1rem}
+.doc h2{
+  margin:2.5rem 0 .75rem;
+  font-family:var(--display);
+  font-weight:400;
+  text-transform:uppercase;
+  font-size:2rem;
+  line-height:1;
+  letter-spacing:.01em;
+  color:var(--ink);
+}
+.doc h3{margin:1.5rem 0 .4rem;font-size:1.125rem;font-weight:650;color:var(--ink)}
 .doc p{margin:.85rem 0 0;text-wrap:pretty}
 .doc ul{margin:.85rem 0 0;padding-left:1.25rem}
 .doc li{margin:.4rem 0 0;text-wrap:pretty}
 .doc dl.data{margin:1rem 0 0}
-.doc dl.data dt{margin:1.1rem 0 0;font-weight:650;color:var(--cream)}
-.doc dl.data dd{margin:.3rem 0 0;color:var(--cloud);text-wrap:pretty}
-.doc article a{color:var(--cloud);text-decoration:underline;text-decoration-color:var(--ice);text-underline-offset:.3em}
-.doc article a:hover{text-decoration-color:var(--cloud)}
-.doc .callout{margin:1.75rem 0 0;padding:1.25rem 1.25rem 1.4rem;background:var(--slate);border:1px solid var(--line);border-left:4px solid var(--ball)}
+.doc dl.data dt{margin:1.1rem 0 0;font-weight:650;color:var(--ink)}
+.doc dl.data dd{margin:.3rem 0 0;color:#D9D9D9;text-wrap:pretty}
+.doc article a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--outline);text-underline-offset:.3em}
+.doc article a:hover{text-decoration-color:var(--ink)}
+.doc .callout{margin:1.75rem 0 0;padding:1.25rem 1.25rem 1.4rem;background:var(--surface);border:1px solid var(--hairline);border-radius:var(--radius-card)}
 .doc .callout h2{margin:0}
-.foot-contact a{white-space:nowrap}
