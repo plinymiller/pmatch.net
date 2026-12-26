@@ -363,3 +363,202 @@ button[type="submit"]:disabled{background:var(--hairline);border-color:var(--hai
 .foot-contact a{white-space:nowrap}
 .credit .copy{font:inherit;font-size:12px;color:inherit;letter-spacing:inherit;white-space:nowrap}
 @media (max-width:640px){.credit{white-space:normal}}
+
+/* Color draft: app accent #E5330A. Header stays black so the logo keeps its contrast. */
+main#message,
+main#content:not(:has(.doc)){
+  background:var(--hot);
+  color:#000000;
+}
+main#message h1,
+main#content:not(:has(.doc)) h1{
+  color:#000000;
+}
+main#message .year,
+main#message .year a,
+main#content:not(:has(.doc)) .year,
+main#content:not(:has(.doc)) .lede,
+main#content:not(:has(.doc)) .body,
+main#content:not(:has(.doc)) .signoff,
+main#content:not(:has(.doc)) .contact,
+main#content:not(:has(.doc)) .contact a{
+  color:#000000;
+}
+main#message .year a,
+main#content:not(:has(.doc)) .contact a{
+  text-decoration-color:#000000;
+}
+main#message a:focus-visible,
+main#content:not(:has(.doc)) .intro a:focus-visible{
+  outline-color:#000000;
+}
+.sheet{
+  background:#000000;
+  border-color:#000000;
+  color:#FFFFFF;
+}
+button[type="submit"]{
+  color:#000000;
+  background:var(--hot);
+  border-color:var(--hot);
+}
+button[type="submit"]:hover{
+  background:#FF4A22;
+  border-color:#FF4A22;
+  color:#000000;
+}
+button[type="submit"]:disabled{
+  background:var(--hairline);
+  border-color:var(--hairline);
+  color:var(--graphite);
+}
+.foot{border-top:4px solid var(--hot)}
+
+/* White stripes draft: mostly white, with red and black sports stripes. */
+:root{
+  --bg:#FFFFFF;
+  --ink:#111111;
+  --graphite:#666666;
+  --hairline:#E0E0E0;
+  --outline:#666666;
+  --surface:#F4F4F4;
+  --field:#FFFFFF;
+  --on-ink:#FFFFFF;
+  --error:#B42318;
+}
+html{background:#FFFFFF;color-scheme:light}
+body{background:#FFFFFF;color:#111111}
+
+.mast{
+  background:#000000;
+  padding:0.85rem 0 0.95rem;
+}
+.mast::after{
+  content:"";
+  display:block;
+  height:18px;
+  margin-top:0.85rem;
+  background:repeating-linear-gradient(
+    -55deg,
+    #111111 0 14px,
+    #111111 14px 22px,
+    #E5330A 22px 36px,
+    #E5330A 36px 44px,
+    #FFFFFF 44px 52px
+  );
+}
+
+main#message,
+main#content:not(:has(.doc)){
+  background:#FFFFFF;
+  color:#111111;
+}
+main#message h1,
+main#content:not(:has(.doc)) h1{
+  color:#111111;
+}
+.intro h1::after{
+  content:"";
+  display:block;
+  width:8.5rem;
+  height:12px;
+  margin-top:1.15rem;
+  background:
+    linear-gradient(#E5330A,#E5330A) left top / 100% 7px no-repeat,
+    linear-gradient(#111111,#111111) left bottom / 62% 3px no-repeat;
+}
+main#message .year,
+main#message .year a,
+main#content:not(:has(.doc)) .year,
+main#content:not(:has(.doc)) .body,
+main#content:not(:has(.doc)) .signoff{
+  color:#111111;
+}
+main#content:not(:has(.doc)) .lede,
+main#content:not(:has(.doc)) .contact{
+  color:#666666;
+}
+main#message .year a,
+main#content:not(:has(.doc)) .contact a{
+  color:#111111;
+  text-decoration-color:#111111;
+}
+main#message a:focus-visible,
+main#content:not(:has(.doc)) a:focus-visible,
+main#content:not(:has(.doc)) button:focus-visible,
+main#content:not(:has(.doc)) input:focus-visible,
+main#content:not(:has(.doc)) select:focus-visible{
+  outline-color:#111111;
+}
+
+.sheet{
+  position:relative;
+  background:#FFFFFF;
+  color:#111111;
+  border:2px solid #111111;
+  border-radius:0;
+  box-shadow:10px 10px 0 #E5330A;
+  padding-top:2.15rem;
+}
+.sheet::before{
+  content:"";
+  position:absolute;
+  left:0;
+  right:0;
+  top:0;
+  height:12px;
+  background:repeating-linear-gradient(
+    90deg,
+    #111111 0 16px,
+    #E5330A 16px 32px
+  );
+}
+.sheet h2{color:#111111}
+input[type="email"],
+input[type="text"],
+select{
+  color:#111111;
+  background-color:#FFFFFF;
+  border-color:#666666;
+}
+.check input{color-scheme:light;accent-color:#111111}
+.privacy a,.confirm a,.alert a,.noscript a{color:#111111}
+
+button[type="submit"]{
+  color:#000000;
+  background:#E5330A;
+  border-color:#E5330A;
+  border-radius:6px;
+}
+button[type="submit"]:hover{
+  background:#F04A24;
+  border-color:#F04A24;
+  color:#000000;
+}
+button[type="submit"]:disabled{
+  background:#E0E0E0;
+  border-color:#E0E0E0;
+  color:#666666;
+}
+
+.foot{
+  background:#FFFFFF;
+  color:#666666;
+  border-top:0;
+  padding-top:0;
+}
+.foot::before{
+  content:"";
+  display:block;
+  height:18px;
+  margin-bottom:2.25rem;
+  background:repeating-linear-gradient(
+    -55deg,
+    #111111 0 14px,
+    #111111 14px 22px,
+    #E5330A 22px 36px,
+    #E5330A 36px 44px,
+    #FFFFFF 44px 52px
+  );
+}
+.foot-contact a{color:#111111}
