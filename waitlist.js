@@ -17,7 +17,7 @@
   var loadedAt = Date.now();
   var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
   var LEVEL_OK = { starting: 1, "2.0-2.9": 1, "3.0-3.9": 1, "4.0-4.9": 1, "5.0-plus": 1, unsure: 1 };
-  var AREA_OK = { dc: 1, md: 1, nova: 1, other: 1 };
+  var AREA_OK = { northeast: 1, midwest: 1, south: 1, west: 1, other: 1 };
   var SOURCE_OK = {
     reddit: 1, facebook: 1, whatsapp: 1, instagram: 1,
     teamreach: 1, meetup: 1, friend: 1, flyer: 1, other: 1
@@ -100,7 +100,7 @@
     if (formTitle) formTitle.hidden = true;
     if (signupPanel && successTitle) signupPanel.setAttribute("aria-labelledby", "success-title");
     errorPanel.hidden = true;
-    successText.textContent = "We will email you at " + val("email") + " when pmatch opens in the DC area.";
+    successText.textContent = "We will email you at " + val("email") + " when pmatch opens.";
     successPanel.hidden = false;
     successTitle.focus();
   }
