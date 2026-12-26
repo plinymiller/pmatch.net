@@ -30,3 +30,18 @@
 .doc article a:hover{text-decoration-color:var(--ink)}
 .doc .callout{margin:1.75rem 0 0;padding:1.25rem 1.25rem 1.4rem;background:var(--surface);border:1px solid var(--hairline);border-radius:var(--radius-card)}
 .doc .callout h2{margin:0}
+
+/* Color draft: orange display type and section rules on the black reading pages. */
+.doc h1{color:var(--hot)}
+.doc h2{
+  padding-top:.85rem;
+  border-top:3px solid var(--hot);
+}
+.doc .callout h2{
+  padding-top:0;
+  border-top:0;
+  color:var(--hot);
+}
+.doc-nav a[aria-current="page"]{
+  border-bottom-color:var(--hot);
+}
