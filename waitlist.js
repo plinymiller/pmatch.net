@@ -17,7 +17,7 @@
   var loadedAt = Date.now();
   var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
   var LEVEL_OK = { starting: 1, "2.0-2.9": 1, "3.0-3.9": 1, "4.0-4.9": 1, "5.0-plus": 1, unsure: 1 };
-  var AREA_OK = { northeast: 1, midwest: 1, south: 1, west: 1, other: 1 };
+  var ZIP_RE = /^\d{5}$/;
   var SOURCE_OK = {
     reddit: 1, facebook: 1, whatsapp: 1, instagram: 1,
     teamreach: 1, meetup: 1, friend: 1, flyer: 1, other: 1
@@ -76,7 +76,7 @@
     var level = val("level");
     if (level && !LEVEL_OK[level]) bad("level", "Please choose one of the options, or leave this blank.");
     var area = val("area");
-    if (area && !AREA_OK[area]) bad("area", "Please choose one of the options, or leave this blank.");
+    if (area && !ZIP_RE.test(area)) bad("area", "Please enter a 5-digit ZIP code, or leave this blank.");
     var source = val("source");
     if (source && !SOURCE_OK[source]) bad("source", "Please choose one of the options, or leave this blank.");
     if (first) { first.focus(); return false; }
