@@ -45,3 +45,32 @@
 .doc-nav a[aria-current="page"]{
   border-bottom-color:var(--hot);
 }
+
+/* White stripes draft */
+.doc h1{color:#111111}
+.doc h1::after{
+  content:"";
+  display:block;
+  width:7rem;
+  height:12px;
+  margin-top:1rem;
+  background:
+    linear-gradient(#E5330A,#E5330A) left top / 100% 7px no-repeat,
+    linear-gradient(#111111,#111111) left bottom / 62% 3px no-repeat;
+}
+.doc h2{
+  color:#111111;
+  border-top:3px solid #E5330A;
+}
+.doc .callout{
+  background:#F4F4F4;
+  border:2px solid #111111;
+  border-radius:0;
+}
+.doc .callout h2{color:#111111;border-top:0}
+.doc dl.data dd{color:#111111}
+.doc-nav a{color:#666666}
+.doc-nav a:hover{color:#111111}
+.doc-nav a[aria-current="page"]{color:#111111;border-bottom-color:#E5330A}
+.doc .updated{color:#666666}
+.doc article a{color:#111111;text-decoration-color:#666666}
