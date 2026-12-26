@@ -562,3 +562,35 @@ button[type="submit"]:disabled{
   );
 }
 .foot-contact a{color:#111111}
+
+/* Courtlines draft: faint pickleball court behind the home and 404 content. */
+main#content:not(:has(.doc)),
+main#message{
+  position:relative;
+  overflow:hidden;
+}
+.court{
+  position:absolute;
+  z-index:0;
+  pointer-events:none;
+  width:min(78vw, 46rem);
+  height:auto;
+  left:-14%;
+  top:4%;
+  transform:rotate(-18deg);
+  transform-origin:center center;
+}
+main#content:not(:has(.doc)) > .wrap,
+main#message > .wrap{
+  position:relative;
+  z-index:1;
+}
+@media (max-width:879px){
+  .court{
+    width:22rem;
+    left:auto;
+    right:-28%;
+    top:-2%;
+    transform:rotate(14deg);
+  }
+}
